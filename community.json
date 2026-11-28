@@ -1,0 +1,8 @@
+{
+  "schema_version": 1,
+  "name": "mf_blelink",
+  "min_version": "1.0.0",
+  "needs_lila": false,
+  "licence": "GPLv3",
+  "description": "Bluetooth LE devices as serial links: a SerialDevice reads a device's notifications and writes its commands through the host's Bluetooth stack (BlueZ on Linux). Includes WitMotion's BLE IMUs."
+}
